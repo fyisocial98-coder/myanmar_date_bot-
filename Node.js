@@ -2,7 +2,7 @@ const TelegramBot = require('node-telegram-bot-api');
 const fetch = require('node-fetch');
 
 const token = '8985395967:AAGS-j320iLo4vKOb5t3eCq5zgHe9UcW2g8'; // သင်ရရှိထားသော Bot Token
-const githubRepo = 'YOUR_GITHUB_USERNAME/myanmar-date-bot'; // GitHub repo URL
+const githubRepo = 'fyisocial98-coder/myanmar_date_bot-'; // GitHub repo URL
 
 const bot = new TelegramBot(token, { polling: true });
 
